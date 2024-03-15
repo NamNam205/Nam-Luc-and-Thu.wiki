@@ -1,14 +1,21 @@
 **Thành Viên:**
 1.Quách Hữu Nam
-ID: NamNam205
-Chữ kí: Nam
-2.Nguyễn Tiến Lực
-ID: lucnguyenoder
-Chữ kí: Luc
-3.Lưu Trần Trọng Tín
-ID: Akuma695
-Chữ kí: Tin
 
+ID: NamNam205
+
+Chữ kí: Nam
+
+2.Nguyễn Tiến Lực
+
+ID: lucnguyenoder
+
+Chữ kí: Luc
+
+3.Lưu Trần Trọng Tín
+
+ID: Akuma695
+
+Chữ kí: Tin
 
 **Bài tập 2. Xây dựng ứng dụng quản lý sinh viên.**
 
