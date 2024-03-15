@@ -1,10 +1,37 @@
-Thành Viên:
+**Thành Viên:**
+1.Quách Hữu Nam
+ID: NamNam205
+Chữ kí: Nam
+2.Nguyễn Tiến Lực
+ID: lucnguyenoder
+Chữ kí: Luc
+3.Lưu Trần Trọng Tín
+ID: Akuma695
+Chữ kí: Tin
 
 
+**Bài tập 2. Xây dựng ứng dụng quản lý sinh viên.**
+
+Yêu cầu:
+- Giao diện cửa sổ JavaFX.
+- Có chức năng quản lý sinh viên.
+
++ Thêm, sửa, xóa sinh viên.
+
++ Liệt kê thông tin về sinh viên, có thể lọc ra các sinh viên có điểm trung bình > n (n tùy chọn). - Có chức năng quản lý môn học.
+
++ Thêm, sửa, xóa môn học.
+- Có chức năng đăng ký học cho sinh viên
+
++ Sinh viên có thể đăng ký môn học mà mình muốn. - Có chức năng nhập điểm cho sinh viên
+
++ Nhập điểm môn học mà sinh viên đã học bằng cách sử dụng chức năng này. - Dữ liệu được lưu trữ xuống file nhị phân
+
++ Cần tạo các lớp liên quan đến “sinh viên”, “môn học” để đọc, ghi xuống 1 hay nhiều file.
+- Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn như ArrayList, LinkedList, Map, ....
+- Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách thêm các nghiệp vụ cho bài toán (tùy chọn).
 
 
-
-
-
-Sơ Đồ Tổng Quát:
+**Sơ Đồ Tổng Quát:**
 ![image](https://github.com/NamNam205/Nam-Luc-and-Thu/assets/160729268/01eb68d1-d1a3-4210-bbe3-0b0176c512d7)
+![image](https://github.com/NamNam205/Nam-Luc-and-Thu/assets/160729268/bd1fdd2f-f6ff-4bae-bfaf-6180e3788a95)
