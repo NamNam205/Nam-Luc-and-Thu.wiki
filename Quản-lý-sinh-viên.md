@@ -1,4 +1,4 @@
-**Thành Viên:**
+#**Thành Viên:**
 
 1.Quách Hữu Nam
 
@@ -18,7 +18,7 @@ ID: Akuma695
 
 Chữ kí: Tin
 
-**Bài tập 2. Xây dựng ứng dụng quản lý sinh viên.**
+#**Bài tập 2. Xây dựng ứng dụng quản lý sinh viên.**
 
 Yêu cầu:
 - Giao diện cửa sổ JavaFX.
@@ -40,7 +40,7 @@ Yêu cầu:
 - Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách thêm các nghiệp vụ cho bài toán (tùy chọn).
 
 
-**Sơ Đồ Tổng Quát:**
+#**Sơ Đồ Tổng Quát:**
 1. UML Component Diagram
 
 ![image](https://github.com/NamNam205/Nam-Luc-and-Thu/assets/160729268/01eb68d1-d1a3-4210-bbe3-0b0176c512d7)
